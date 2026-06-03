@@ -1,5 +1,5 @@
 import { Card } from 'antd';
-import type { StudentProps } from '../model/student.types.ts';
+import type { StudentProps } from '../../../model/student.types.ts';
 import { useNavigate  } from "react-router";
 import styles from './styles.module.css';
 

@@ -1,5 +1,5 @@
-import { StudentCard } from "../../../entities/StudentCard/ui";
-import type { Student } from "../../../entities/StudentCard/model/student.types.ts";
+import { StudentCard } from "../../../entities/Student/ui/StudentCard/ui";
+import type { Student } from "../../../entities/Student/model/student.types.ts";
 import { Col, Row, Card, Skeleton, Button, Empty, Space, Typography } from 'antd';
 import { ReloadOutlined, UserOutlined } from '@ant-design/icons';
 

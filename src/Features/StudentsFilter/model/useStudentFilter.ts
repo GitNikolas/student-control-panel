@@ -1,5 +1,5 @@
 import { useState, useMemo, useCallback } from 'react';
-import type { Student } from '../../../entities/StudentCard/model/student.types';
+import type { Student } from '../../../entities/Student/model/student.types.ts';
 import type { StudentFilter } from "./filter.types.ts";
 import { STATUSES, SORT_DIRECTION } from "./constants.ts";
 

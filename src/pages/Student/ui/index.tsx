@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useParams } from 'react-router';
 import { Card, Typography, Descriptions, Spin, Alert, Space, Row, Col, Statistic, Tag, Button, Select, Input, message } from 'antd';
 import { MailOutlined, PhoneOutlined, CalendarOutlined, CheckCircleOutlined, MessageOutlined, EditOutlined, SaveOutlined, CloseOutlined } from '@ant-design/icons';
-import type { Student as StudentT } from "../../../entities/StudentCard/model/student.types.ts";
+import type { Student as StudentT } from "../../../entities/Student/model/student.types.ts";
 
 const { Title, Text } = Typography;
 const { TextArea } = Input;
@@ -17,7 +17,7 @@ export const Student = () => {
     const [editComment, setEditComment] = useState<string>('');
     const { id } = useParams();
 
-    const fetchStudent = async () => {
+    const fetchStudent = async (id) => {
         try {
             setIsLoading(true);
             const res = await fetch(`${import.meta.env.VITE_API_HOST}/students/${id}`);
@@ -31,7 +31,7 @@ export const Student = () => {
     };
 
     useEffect(() => {
-        fetchStudent();
+        fetchStudent(id);
     }, [id]);
 
     const handleEdit = () => {

@@ -7,7 +7,7 @@ import {
     StarOutlined
 } from '@ant-design/icons';
 
-import type { Student } from "../../../entities/StudentCard/model/student.types.ts";
+import type { Student } from "../../../entities/Student/model/student.types.ts";
 import { COURSE_OPTIONS } from "../model/constants.ts";
 import styles from './CreateStudentModal.module.css';
 

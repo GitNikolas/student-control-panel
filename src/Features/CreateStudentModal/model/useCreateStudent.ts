@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type {Student} from "../../../entities/StudentCard/model/student.types.ts";
+import type {Student} from "../../../entities/Student/model/student.types.ts";
 
 export const useCreateStudent = () => {
     const [isLoading, setIsLoading] = useState(false);
